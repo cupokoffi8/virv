@@ -1,0 +1,7 @@
+services:
+  vegeta:
+    build: .
+    container_name: vegeta-bot
+    restart: unless-stopped
+    env_file:
+      - .env
