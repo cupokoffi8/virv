@@ -12,3 +12,6 @@ See the logs from `docker compose logs -f`
 
 # 4.) 
 Rebuild using `docker compose up -d --build --force-recreate` 
+
+# 5.) OPTIONAL 
+Run the console from `python .\src\console.py` 
